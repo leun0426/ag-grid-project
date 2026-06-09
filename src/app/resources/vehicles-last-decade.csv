@@ -1,0 +1,242 @@
+Year,Make,Model,Engine,Doors,Drivetrain
+2026,Toyota,RAV4,2.5L 4-Cyl Hybrid,4,AWD
+2026,Honda,Prelude,2.0L 4-Cyl Hybrid,2,FWD
+2026,Honda,Passport,3.5L V6,4,AWD
+2026,Honda,Odyssey,3.5L V6,4,FWD
+2026,Hyundai,Palisade,3.5L V6 Turbo,4,AWD
+2026,Hyundai,Ioniq 9,Dual-Motor Electric,4,AWD
+2026,Kia,K4,1.6L 4-Cyl Turbo,4,FWD
+2026,Mazda,CX-5,2.5L 4-Cyl,4,AWD
+2026,Nissan,Leaf,Single-Motor Electric,4,FWD
+2026,Subaru,Outback,2.4L 4-Cyl Turbo,4,AWD
+2026,BMW,iX3,Dual-Motor Electric,4,AWD
+2026,Chevrolet,Bolt,Single-Motor Electric,4,FWD
+2026,Jeep,Recon,Dual-Motor Electric,4,4WD
+2026,Jeep,Cherokee,1.6L 4-Cyl Turbo Hybrid,4,4WD
+2026,Rivian,R2,Dual-Motor Electric,4,AWD
+2026,Cadillac,Vistiq,Dual-Motor Electric,4,AWD
+2026,Ram,1500 REV,Dual-Motor Electric,4,AWD
+2026,Porsche,911 Turbo S,3.8L 6-Cyl Hybrid,2,AWD
+2026,Subaru,Trailseeker,Single-Motor Electric,4,AWD
+2026,Toyota,4Runner,2.4L 4-Cyl Turbo,4,4WD
+2026,Ford,Maverick Lobo,2.0L 4-Cyl Turbo,4,AWD
+2025,Hyundai,Ioniq 5 N,Dual-Motor Electric,4,AWD
+2025,Chevrolet,Equinox,1.5L 4-Cyl Turbo,4,AWD
+2025,Chevrolet,Corvette ZR1,5.5L V8 Turbo,2,RWD
+2025,Ford,Explorer,2.3L 4-Cyl Turbo,4,RWD
+2025,Toyota,Camry,2.5L 4-Cyl Hybrid,4,AWD
+2025,Honda,Civic,2.0L 4-Cyl Hybrid,4,FWD
+2025,Toyota,Land Cruiser,2.4L 4-Cyl Hybrid,4,4WD
+2025,Jeep,Wrangler,2.0L 4-Cyl Turbo,4,4WD
+2025,Jeep,Grand Cherokee,3.6L V6,4,4WD
+2025,Chevrolet,Blazer EV,Dual-Motor Electric,4,AWD
+2025,Ford,Mustang Dark Horse,5.0L V8,2,RWD
+2025,Lexus,GX 550,3.4L V6 Twin-Turbo,4,4WD
+2025,Lexus,TX 500h,2.4L 4-Cyl Hybrid,4,AWD
+2025,Subaru,Forester,2.5L 4-Cyl,4,AWD
+2025,Acura,Integra Type S,2.0L 4-Cyl Turbo,4,FWD
+2025,Audi,Q5,2.0L 4-Cyl Turbo,4,AWD
+2025,BMW,X3,2.0L 4-Cyl Turbo,4,AWD
+2025,Mercedes-Benz,G 550,3.0L 6-Cyl Turbo,4,4WD
+2025,Porsche,Macan Electric,Dual-Motor Electric,4,AWD
+2025,Tesla,Model Y,Dual-Motor Electric,4,AWD
+2025,Tesla,Model 3,Single-Motor Electric,4,RWD
+2025,Lucid,Air,Dual-Motor Electric,4,AWD
+2025,GMC,Sierra EV,Dual-Motor Electric,4,4WD
+2025,Chevrolet,Silverado EV,Dual-Motor Electric,4,4WD
+2025,Toyota,Prius,2.0L 4-Cyl Hybrid,4,AWD
+2025,Ford,F-150 Lightning,Dual-Motor Electric,4,4WD
+2025,Ram,1500,3.0L 6-Cyl Twin-Turbo,4,4WD
+2025,Genesis,GV80 Coupe,3.5L V6 Turbo,4,AWD
+2025,Genesis,GV70,2.5L 4-Cyl Turbo,4,AWD
+2024,Chevrolet,Trax,1.2L 3-Cyl Turbo,4,FWD
+2024,Toyota,Tacoma,2.4L 4-Cyl Turbo,4,4WD
+2024,Ford,Mustang,5.0L V8,2,RWD
+2024,Ford,Ranger,2.3L 4-Cyl Turbo,4,4WD
+2024,Toyota,Grand Highlander,2.4L 4-Cyl Turbo,4,AWD
+2024,Lexus,TX,2.4L 4-Cyl Turbo,4,FWD
+2024,Acura,ZDX,Dual-Motor Electric,4,AWD
+2024,Honda,Prologue,Dual-Motor Electric,4,AWD
+2024,Chevrolet,Corvette E-Ray,6.2L V8 Hybrid,2,AWD
+2024,Cadillac,Celestiq,Dual-Motor Electric,4,AWD
+2024,Porsche,Cayenne,3.0L V6 Turbo,4,AWD
+2024,Mercedes-Benz,E-Class,3.0L 6-Cyl Turbo,4,AWD
+2024,BMW,5 Series,2.0L 4-Cyl Turbo,4,RWD
+2024,Subaru,Impreza,2.0L 4-Cyl,5,AWD
+2024,Subaru,Crosstrek,2.0L 4-Cyl,5,AWD
+2024,Hyundai,Santa Fe,2.5L 4-Cyl Turbo,4,AWD
+2024,Kia,EV9,Dual-Motor Electric,4,AWD
+2024,Mazda,CX-90,3.3L 6-Cyl Turbo,4,AWD
+2024,Nissan,Z Nismo,3.0L V6 Twin-Turbo,2,RWD
+2024,GMC,Acadia,2.5L 4-Cyl Turbo,4,AWD
+2024,Toyota,Crown Signia,2.5L 4-Cyl Hybrid,4,AWD
+2024,Porsche,911 Dakar,3.0L 6-Cyl Twin-Turbo,2,AWD
+2024,Ford,Super Duty,6.7L V8 Diesel,4,4WD
+2024,GMC,Canyon,2.7L 4-Cyl Turbo,4,4WD
+2024,Chevrolet,Colorado,2.7L 4-Cyl Turbo,4,4WD
+2024,Land Rover,Range Rover Sport,3.0L 6-Cyl Hybrid,4,4WD
+2024,Polestar,2,Single-Motor Electric,4,FWD
+2024,Volvo,EX30,Single-Motor Electric,4,RWD
+2024,Nissan,Ariya,Dual-Motor Electric,4,AWD
+2024,Cadillac,Lyriq,Dual-Motor Electric,4,AWD
+2023,Toyota,Prius,2.0L 4-Cyl Hybrid,4,FWD
+2023,Honda,CR-V,1.5L 4-Cyl Turbo,4,FWD
+2023,Honda,Pilot,3.5L V6,4,AWD
+2023,Hyundai,Ioniq 6,Dual-Motor Electric,4,AWD
+2023,BMW,M2,3.0L 6-Cyl Twin-Turbo,2,RWD
+2023,Nissan,Z,3.0L 6-Cyl Twin-Turbo,2,RWD
+2023,Chevrolet,Corvette Z06,5.5L V8,2,RWD
+2023,Toyota,Sequoia,3.4L V6 Hybrid,4,4WD
+2023,Lexus,RX,2.4L 4-Cyl Turbo,4,AWD
+2023,Lexus,RZ 450e,Dual-Motor Electric,4,AWD
+2023,Mercedes-Benz,EQE,Dual-Motor Electric,4,AWD
+2023,Genesis,GV60,Dual-Motor Electric,4,AWD
+2023,Kia,Sportage,2.5L 4-Cyl,4,AWD
+2023,Hyundai,Tucson,2.5L 4-Cyl,4,AWD
+2023,Toyota,Corolla Cross,2.0L 4-Cyl,4,AWD
+2023,Honda,HR-V,2.0L 4-Cyl,4,FWD
+2023,Ford,Super Duty,7.3L V8,4,4WD
+2023,Ram,2500 Heavy Duty,6.4L V8,4,4WD
+2023,Chevrolet,Silverado 1500,5.3L V8,4,4WD
+2023,GMC,Sierra 1500,5.3L V8,4,4WD
+2023,Mazda,CX-50,2.5L 4-Cyl Turbo,4,AWD
+2023,Mitsubishi,Outlander,2.5L 4-Cyl,4,4WD
+2023,Subaru,Solterra,Dual-Motor Electric,4,AWD
+2023,Toyota,bZ4X,Dual-Motor Electric,4,AWD
+2023,BMW,XM,4.4L V8 Hybrid,4,AWD
+2023,Audi,Q8 e-tron,Dual-Motor Electric,4,AWD
+2023,Audi,A4,2.0L 4-Cyl Turbo,4,AWD
+2022,Honda,Civic,1.5L 4-Cyl Turbo,4,FWD
+2022,Toyota,Tundra,3.4L V6 Twin-Turbo,4,4WD
+2022,Jeep,Grand Wagoneer,6.4L V8,4,4WD
+2022,Jeep,Wagoneer,5.7L V8,4,4WD
+2022,Ford,Maverick,2.0L 4-Cyl Turbo,4,AWD
+2022,Ford,Bronco,2.3L 4-Cyl Turbo,4,4WD
+2022,Ford,Bronco Sport,1.5L 3-Cyl Turbo,4,4WD
+2022,Hyundai,Ioniq 5,Dual-Motor Electric,4,AWD
+2022,Kia,EV6,Dual-Motor Electric,4,AWD
+2022,Genesis,GV70,2.5L 4-Cyl Turbo,4,AWD
+2022,Acura,MDX,3.5L V6,4,AWD
+2022,Infiniti,QX60,3.5L V6,4,AWD
+2022,Nissan,Pathfinder,3.5L V6,4,4WD
+2022,Lexus,NX,2.5L 4-Cyl,4,AWD
+2022,Mercedes-Benz,C-Class,2.0L 4-Cyl Turbo,4,AWD
+2022,BMW,4 Series,2.0L 4-Cyl Turbo,2,RWD
+2022,Audi,A3,2.0L 4-Cyl Turbo,4,FWD
+2022,Subaru,Outback Wilderness,2.4L 4-Cyl Turbo,4,AWD
+2022,Subaru,WRX,2.4L 4-Cyl Turbo,4,AWD
+2022,Volkswagen,Taos,1.5L 4-Cyl Turbo,4,FWD
+2022,Volkswagen,Golf GTI,2.0L 4-Cyl Turbo,4,FWD
+2022,Volkswagen,Golf R,2.0L 4-Cyl Turbo,4,AWD
+2022,Porsche,911 GT3,4.0L 6-Cyl,2,RWD
+2022,Polestar,1,2.0L 4-Cyl Hybrid,2,AWD
+2022,GMC,Hummer EV,Tri-Motor Electric,4,4WD
+2022,Rivian,R1T,Quad-Motor Electric,4,AWD
+2022,Rivian,R1S,Quad-Motor Electric,4,AWD
+2021,Ford,F-150,3.5L V6 Hybrid,4,4WD
+2021,Ford,Bronco,2.7L 4-Cyl Turbo,4,4WD
+2021,Jeep,Wrangler 4xe,2.0L 4-Cyl PHEV,4,4WD
+2021,Toyota,Sienna,2.5L 4-Cyl Hybrid,4,AWD
+2021,Toyota,Venza,2.5L 4-Cyl Hybrid,4,AWD
+2021,Honda,Civic Type R,2.0L 4-Cyl Turbo,4,RWD
+2021,Acura,TLX,2.0L 4-Cyl Turbo,4,FWD
+2021,Genesis,GV80,3.5L V6 Twin-Turbo,4,AWD
+2021,Mercedes-Benz,S-Class,3.0L 6-Cyl Turbo,4,AWD
+2021,BMW,M3,3.0L 6-Cyl Twin-Turbo,4,RWD
+2021,Porsche,911 Carrera,3.0L 6-Cyl Twin-Turbo,2,RWD
+2021,Chevrolet,Tahoe,5.3L V8,4,4WD
+2021,GMC,Yukon,5.3L V8,4,4WD
+2021,Chevrolet,Suburban,5.3L V8,4,4WD
+2021,Cadillac,Escalade,6.2L V8,4,4WD
+2021,Mazda,CX-30,2.5L 4-Cyl,4,AWD
+2021,Mazda,MX-30,Single-Motor Electric,4,FWD
+2021,Nissan,Rogue,2.5L 4-Cyl,4,FWD
+2021,Nissan,Sentra,2.0L 4-Cyl,4,FWD
+2021,Hyundai,Elantra N,2.0L 4-Cyl Turbo,4,FWD
+2021,Hyundai,Tucson,2.5L 4-Cyl,4,FWD
+2021,Kia,Sorento,2.5L 4-Cyl Turbo,4,AWD
+2021,Kia,K5,1.6L 4-Cyl Turbo,4,FWD
+2021,Subaru,Forester,2.5L 4-Cyl,4,AWD
+2021,Volvo,XC40 Recharge,Dual-Motor Electric,4,AWD
+2020,Toyota,Corolla,1.8L 4-Cyl,4,FWD
+2020,Toyota,RAV4 Prime,2.5L 4-Cyl PHEV,4,AWD
+2020,Toyota,Supra,3.0L 6-Cyl Turbo,2,RWD
+2020,Honda,CR-V Hybrid,2.0L 4-Cyl Hybrid,4,AWD
+2020,Hyundai,Sonata,1.6L 4-Cyl Turbo,4,FWD
+2020,Hyundai,Palisade,3.8L V6,4,AWD
+2020,Kia,Telluride,3.8L V6,4,AWD
+2020,Subaru,Outback,2.5L 4-Cyl,4,AWD
+2020,Subaru,Legacy,2.5L 4-Cyl,4,AWD
+2020,Chevrolet,Corvette Stingray,6.2L V8,2,RWD
+2020,Ford,Escape,1.5L 3-Cyl Turbo,4,FWD
+2020,Ford,Explorer,2.3L 4-Cyl Turbo,4,RWD
+2020,Lincoln,Aviator,3.0L V6 Turbo,4,AWD
+2020,Cadillac,CT4,2.0L 4-Cyl Turbo,4,RWD
+2020,Cadillac,CT5,2.0L 4-Cyl Turbo,4,RWD
+2020,BMW,2 Series Gran Coupe,2.0L 4-Cyl Turbo,4,AWD
+2020,BMW,X6,3.0L 6-Cyl Turbo,4,AWD
+2020,Mercedes-Benz,GLB,2.0L 4-Cyl Turbo,4,AWD
+2020,Mercedes-Benz,GLE,2.0L 6-Cyl Turbo,4,AWD
+2020,Audi,A6,3.0L V6 Turbo,4,AWD
+2020,Audi,S8,4.0L V8 Turbo,4,AWD
+2020,Porsche,Taycan Turbo,Dual-Motor Electric,4,AWD
+2020,Mazda,CX-30,2.5L 4-Cyl,4,AWD
+2020,Nissan,Sentra,2.0L 4-Cyl,4,FWD
+2020,Volvo,V60 Cross Country,2.0L 4-Cyl Turbo,4,AWD
+2019,Toyota,RAV4,2.5L 4-Cyl,4,AWD
+2019,Toyota,Avalon,3.5L V6,4,FWD
+2019,Honda,Insight,1.5L 4-Cyl Hybrid,4,FWD
+2019,Honda,Passport,3.5L V6,4,AWD
+2019,Ram,1500,5.7L V8,4,4WD
+2019,Chevrolet,Silverado 1500,5.3L V8,4,4WD
+2019,GMC,Sierra 1500,5.3L V8,4,4WD
+2019,Subaru,Forester,2.5L 4-Cyl,4,AWD
+2019,Hyundai,Santa Fe,2.4L 4-Cyl,4,AWD
+2019,Kia,Forte,2.0L 4-Cyl,4,FWD
+2019,BMW,3 Series,2.0L 4-Cyl Turbo,4,RWD
+2019,BMW,Z4,3.0L 6-Cyl Turbo,2,RWD
+2019,Mercedes-Benz,A-Class,2.0L 4-Cyl Turbo,4,FWD
+2019,Audi,A8,3.0L V6 Turbo,4,AWD
+2019,Porsche,911,3.0L 6-Cyl Twin-Turbo,2,RWD
+2019,Infiniti,QX50,2.0L 4-Cyl Turbo,4,FWD
+2019,Acura,RDX,2.0L 4-Cyl Turbo,4,AWD
+2019,Volvo,S60,2.0L 4-Cyl Turbo,4,FWD
+2019,Mazda,Mazda3,2.5L 4-Cyl,4,FWD
+2019,Ford,Ranger,2.3L 4-Cyl Turbo,4,4WD
+2018,Toyota,Camry,2.5L 4-Cyl,4,FWD
+2018,Honda,Accord,1.5L 4-Cyl Turbo,4,FWD
+2018,Honda,Odyssey,3.5L V6,4,FWD
+2018,Jeep,Wrangler,3.6L V6,4,4WD
+2018,Jeep,Compass,2.4L 4-Cyl,4,4WD
+2018,Subaru,Crosstrek,2.0L 4-Cyl,4,AWD
+2018,Chevrolet,Equinox,1.5L 4-Cyl Turbo,4,FWD
+2018,GMC,Terrain,1.5L 4-Cyl Turbo,4,FWD
+2018,Audi,Q5,2.0L 4-Cyl Turbo,4,AWD
+2018,Audi,A6,2.0L 4-Cyl Turbo,4,FWD
+2018,BMW,X3,2.0L 4-Cyl Turbo,4,AWD
+2018,Mercedes-Benz,CLS,3.0L 6-Cyl Turbo,4,AWD
+2018,Porsche,Panamera,3.0L V6 Turbo,4,AWD
+2018,Volvo,XC60,2.0L 4-Cyl Turbo,4,AWD
+2018,Volvo,XC40,2.0L 4-Cyl Turbo,4,AWD
+2018,Hyundai,Accent,1.6L 4-Cyl,4,FWD
+2018,Kia,Stinger,2.0L 4-Cyl Turbo,4,RWD
+2018,Kia,Rio,1.6L 4-Cyl,4,FWD
+2018,Nissan,Leaf,Single-Motor Electric,4,FWD
+2018,Nissan,Kicks,1.6L 4-Cyl,4,FWD
+2017,Toyota,Prius Prime,1.8L 4-Cyl PHEV,4,FWD
+2017,Toyota,C-HR,2.0L 4-Cyl,4,FWD
+2017,Honda,Civic Hatchback,1.5L 4-Cyl Turbo,4,FWD
+2017,Honda,CR-V,1.5L 4-Cyl Turbo,4,FWD
+2017,Subaru,Impreza,2.0L 4-Cyl,4,AWD
+2017,Audi,Q7,2.0L 4-Cyl Turbo,4,AWD
+2017,Audi,A5,2.0L 4-Cyl Turbo,4,AWD
+2017,BMW,5 Series,2.0L 4-Cyl Turbo,4,RWD
+2017,Mercedes-Benz,E-Class,2.0L 4-Cyl Turbo,4,AWD
+2017,Porsche,911 Carrera,3.0L 6-Cyl Twin-Turbo,2,RWD
+2017,Hyundai,Elantra,2.0L 4-Cyl,4,FWD
+2017,Genesis,G80,3.8L V6,4,RWD
+2017,Genesis,G90,3.3L V6 Twin-Turbo,4,RWD
+2017,Chrysler,Pacifica,3.6L V6,4,FWD
+2017,Buick,LaCrosse,3.6L V6,4,FWD
+2017,Lincoln,Continental,3.7L V6,4,FWD
+2017,Chevrolet,Bolt EV,Single-Motor Electric,4,FWD

@@ -1,0 +1,18 @@
+{
+  "extends": "./tsconfig.json",
+  "compilerOptions": {
+    "outDir": "./out-tsc/spec",
+    "types": [
+      "vitest/globals"
+    ],
+    "paths": {
+      "@app/*": ["./src/app/*"]
+    },
+    "composite": true,
+  },
+  "include": [
+    "src/**/*.d.ts",
+    "src/app/**/*.ts",
+    "src/app/**/*.spec.ts"
+  ]
+}

@@ -1,0 +1,22 @@
+
+<main class="main">
+  <div class="content">
+    @if(showModal()) {
+      <loading-modal></loading-modal>
+    }
+    @if(vehiclesList().length > 0) {
+      <ag-grid-angular
+        style="width: 100%; height: 100vh;"
+        class="ag-theme-quartz" 
+        [rowData]="vehiclesList()"
+        [columnDefs]="colDefs"
+        [treeData]="treeData"
+        [getDataPath]="getDataPath"
+        [autoGroupColumnDef]="autoGroupColumnDef">
+      </ag-grid-angular>
+
+    }
+  </div>
+</main>
+
+<router-outlet />
